@@ -36,8 +36,6 @@ h2 {
 }
 
 p {
-    margin-bottom: 0.75rem;
-
     margin: 0 auto 0.75rem;
     max-width: 60ch;
     text-align: center;
@@ -85,7 +83,6 @@ nav ul {
 section {
     padding: 1rem;
     border-radius: 3px;
-    margin-bottom: 0rem;
 }
 
 section img {
