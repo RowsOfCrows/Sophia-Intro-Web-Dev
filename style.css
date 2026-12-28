@@ -1,5 +1,5 @@
 :root {
-    --creamwhite: #FDF6EC;
+    --cream: #FDF6EC;
     --brown: #4A2C17;
     --orange: #C97B2D;
     --beige: #EADBC8;
@@ -14,12 +14,11 @@
 }
 
 html {
-    background-color: var(--creamwhite);
+    background-color: var(--cream);
 }
 
 
 body {
-    font-family: sans-serif;
     color: var(--brown);
     line-height: 1.6;
 }
